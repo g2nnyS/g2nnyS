@@ -1,19 +1,10 @@
-我是王小美
+![chat](https://github.com/g2nnyS/g2nnyS/blob/main/chat.png)
 
-业余电台BD7PVQ
-
-
-Telegram频道: [@Wang_Xiaomei](https://t.me.Wang_Xiaomei)
-
-via me:
-
-Email: i@ganyu.rocks(优先找这个，我看到了自然会回复)
-
-Telegram:[@Ganyu_Genshin](https://t.me/Ganyu_Genshin)
+<center><h1>世界，向王小美说再见......</h1></center>
 
 [![Tokens Stats](https://tokens.ci/api/embed/g2nnyS/svg?view=3d&sort=cost&compact=1)](https://tokens.ci/u/g2nnyS)
 
-GPG 公钥:
+<center><h2>密码学已死:</h2></center>
 
 ```
 -----BEGIN PGP PUBLIC KEY BLOCK-----
@@ -97,6 +88,11 @@ cpcsY1rKygysdJBx2qf8P1Ri7TpKb6RxTg5C21JMAap8h5s+4ujHdbKwJfY=
 
 #### 访问次数（从2022/12/6起）
 ![](https://count.getloli.com/get/@g2nnyS?theme=rule34)
+
+
+Telegram: [@Wang_Xiaomei](https://t.me.Wang_Xiaomei)
+
+Email: i@ganyu.rocks
 
 ---
 ![wife](https://github.com/g2nnyS/g2nnyS/blob/main/wife.png)
