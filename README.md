@@ -1,7 +1,5 @@
 ![chat](https://github.com/g2nnyS/g2nnyS/blob/main/chat.png)
 
-<center><h1>世界，向王小美说再见......</h1></center>
-
 [![Tokens Stats](https://tokens.ci/api/embed/g2nnyS/svg?view=3d&sort=cost&compact=1)](https://tokens.ci/u/g2nnyS)
 
 <center><h2>密码学已死:</h2></center>
